@@ -41,7 +41,7 @@ export const pageQuery = graphql`
 `;
 
 const Home = ({ data }: PageProps<Queries.IndexPageQuery>): ReactElement => {
-  const [photos2024, photos2025, photos2026, drawings] = usePhotoGallery();
+  const [photos2026, drawings] = usePhotoGallery();
 
   const {
     berichtsint,
@@ -282,30 +282,6 @@ const Home = ({ data }: PageProps<Queries.IndexPageQuery>): ReactElement => {
             Klik op de foto voor een vergroting
           </p>
           <PhotoGallery images={photos2026} />
-        </div>
-      </Section>
-
-      <Section>
-        <div>
-          <h3 className="text-center">
-            Foto&apos;s van de aankomst op <strong>15 november</strong> 2025
-          </h3>
-          <p className="text-center mt-4 mb-8">
-            Klik op de foto voor een vergroting
-          </p>
-          <PhotoGallery images={photos2025} />
-        </div>
-      </Section>
-
-      <Section>
-        <div>
-          <h3 className="text-center">
-            Foto&apos;s van de aankomst op <strong>16 november</strong> 2024
-          </h3>
-          <p className="text-center mt-4 mb-8">
-            Klik op de foto voor een vergroting
-          </p>
-          <PhotoGallery images={photos2024} />
         </div>
       </Section>
 
