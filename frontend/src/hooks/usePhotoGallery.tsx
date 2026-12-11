@@ -1,8 +1,8 @@
 import { graphql, useStaticQuery } from "gatsby";
 
 export const usePhotoGallery = () => {
-  const { photos2026, drawings } =
-    useStaticQuery<Queries.photoGalleryQuery>(graphql`
+  const { photos2026, drawings } = useStaticQuery<Queries.photoGalleryQuery>(
+    graphql`
       query photoGallery {
         photos2026: allFile(
           filter: { relativeDirectory: { eq: "photos-2026" } }
@@ -40,7 +40,8 @@ export const usePhotoGallery = () => {
           }
         }
       }
-    `);
+    `,
+  );
 
   return [photos2026.nodes, drawings.nodes];
 };
