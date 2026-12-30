@@ -7,10 +7,10 @@ Get the project running on your computer to make code changes.
 Install these first:
 
 - **[Git](https://git-scm.com/downloads)** - To download and track changes
-- **[Node.js](https://nodejs.org/)** (version 24) - To run the website
+- **[Node.js](https://nodejs.org/)** (version 26) - To run the website
 - **[Yarn](https://yarnpkg.com/getting-started/install)** - To install dependencies
 
-**Recommended:** Use [Homebrew](https://brew.sh/) to install Git and Node.js on macOS/Linux, then enable Yarn via [Corepack](https://nodejs.org/api/corepack.html) (included with Node.js 24+):
+**Recommended:** Use [Homebrew](https://brew.sh/) to install Git and Node.js on macOS/Linux, then enable Yarn via [Corepack](https://nodejs.org/api/corepack.html)
 
 ```bash
 brew install node
