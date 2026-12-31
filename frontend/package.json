@@ -13,7 +13,7 @@
     "check-types": "tsc --noEmit"
   },
   "dependencies": {
-    "@fontsource/alfa-slab-one": "^5.2.8",
+    "@fontsource/alfa-slab-one": "^6.0.1",
     "@fontsource/courgette": "^5.2.7",
     "dayjs": "^1.11.19",
     "gatsby": "^5.16.1",
